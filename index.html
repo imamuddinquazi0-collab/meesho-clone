@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Meesho-inspired frontend shopping project">
+  <title>Meesho Clone | Online Shopping</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="top-strip">Lowest Prices • Best Quality Shopping • Free Delivery on selected products</div>
+  <header class="header">
+    <a class="logo" href="#home">meesho<span>.</span></a>
+    <form class="search" id="searchForm">
+      <span>⌕</span><input id="searchInput" type="search" placeholder="Try Saree, Kurti, Shoes and More">
+      <button type="submit">Search</button>
+    </form>
+    <nav class="header-actions">
+      <a href="#wishlist">♡ <span>Wishlist</span><b id="wishCount">0</b></a>
+      <a href="#cart">🛒 <span>Cart</span><b id="cartCount">0</b></a>
+      <a href="#profile">♙ <span>Account</span></a>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+  </header>
+  <nav class="nav" id="mainNav">
+    <a href="#home">Home</a><a href="#shop?category=Women">Women</a><a href="#shop?category=Men">Men</a>
+    <a href="#shop?category=Kids">Kids</a><a href="#shop?category=Beauty">Beauty</a>
+    <a href="#shop?category=Home">Home &amp; Kitchen</a><a href="#shop?category=Electronics">Electronics</a>
+    <a href="#orders">My Orders</a>
+  </nav>
+  <main id="app" class="container" aria-live="polite"></main>
+  <footer class="footer">
+    <div><a class="logo" href="#home">meesho<span>.</span></a><p>Online shopping made simple.</p></div>
+    <div><b>Shop</b><a href="#shop">All products</a><a href="#wishlist">Wishlist</a><a href="#orders">My orders</a></div>
+    <div><b>Account</b><a href="#login">Login</a><a href="#signup">Create account</a><a href="#profile">Profile</a></div>
+    <div><b>Project information</b><p>This is an educational frontend demo. No real payment or order processing.</p></div>
+    <small>© 2026 Meesho Clone — Student Practice Project</small>
+  </footer>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
